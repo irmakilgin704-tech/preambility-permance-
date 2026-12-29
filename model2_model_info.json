@@ -1,0 +1,29 @@
+{
+    "model_name": "Model 2 Random Forest",
+    "algorithm": "RandomForestRegressor",
+    "target": "log10_permeance_m_s",
+    "measurements": 59,
+    "unique_compounds": 23,
+    "features": [
+        "Molecular_Weight",
+        "MolLogP",
+        "TPSA",
+        "HBD",
+        "HBA",
+        "Rotatable_Bonds",
+        "donor_pH",
+        "pH_missing"
+    ],
+    "n_estimators": 300,
+    "max_features": 1.0,
+    "min_samples_leaf": 1,
+    "max_depth": 8,
+    "random_state": 42,
+    "preprocessing": "SimpleImputer(strategy='median')",
+    "validation_method": "Nested Leave-One-Compound-Out",
+    "nested_loco_R2": 0.409805,
+    "nested_loco_MAE": 0.687088,
+    "nested_loco_RMSE": 1.120311,
+    "model_fit_purpose": "Full-data model for prediction and SHAP interpretation",
+    "note": "Nested LOCO metrics are separate from the full-data fitted model."
+}
